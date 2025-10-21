@@ -1,0 +1,31 @@
+{
+  "name": "windsurf-analytics-collector",
+  "version": "1.0.0",
+  "description": "Data collector for Windsurf Analytics API to InfluxDB",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "collect": "npm run build && node dist/index.js collect",
+    "check-inactive": "npm run build && node dist/index.js check-inactive"
+  },
+  "keywords": ["windsurf", "analytics", "influxdb", "grafana"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@influxdata/influxdb-client": "^1.35.0",
+    "axios": "^1.7.9",
+    "commander": "^12.1.0",
+    "date-fns": "^4.1.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
